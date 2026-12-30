@@ -1,0 +1,13 @@
+/**
+ * 模型数据
+ * 页面上的「添加 / 编辑 / 删除」会通过开发服务器接口直接写回这个文件（需要 npm run dev）
+ * 也可以手动按同样格式编辑，保存后页面会自动刷新
+ */
+export const mockModels = [
+  { id: 'm1', name: 'Qwen-Image 主模型', type: 'checkpoint', baseModel: 'Qwen-Image', triggerWords: '无需触发词', filePath: 'F:\\ComfyUI\\models\\checkpoints\\qwen-image.safetensors', sizeText: '20GB', tags: ['古风', '高质量'], favorite: true, note: '本地原生 2K 出图用，不调 API', image: '', recommendParams: '采样器：Euler\n步数：30\nCFG：4\n尺寸：1664 × 928（原生 2K 放大）\n批次：1', recommendPrompt: 'masterpiece, best quality, ultra detailed, natural lighting', url: 'https://huggingface.co/Qwen/Qwen-Image' },
+  { id: 'm2', name: 'Illustrious XL v1.0', type: 'checkpoint', baseModel: 'Illustrious', triggerWords: '', filePath: 'F:\\ComfyUI\\models\\checkpoints\\illustriousXL_v10.safetensors', sizeText: '6.6GB', tags: ['二次元', '御姐'], favorite: true, note: '主要出图底模', image: '', recommendParams: '采样器：DPM++ 2M Karras\n步数：28\nCFG：6.5\n尺寸：832 × 1216\n高清修复：4x-UltraSharp 2 次', recommendPrompt: 'masterpiece, best quality, amazing quality, absurdres, very aesthetic, 1girl, solo', url: 'https://civitai.com/models/illustrious' },
+  { id: 'm3', name: 'Pony Diffusion V6', type: 'checkpoint', baseModel: 'Pony', triggerWords: 'score_9, score_8_up', filePath: 'F:\\ComfyUI\\models\\checkpoints\\ponyDiffusionV6XL.safetensors', sizeText: '6.5GB', tags: ['二次元'], favorite: false, note: '', image: '', recommendParams: '采样器：Euler a\n步数：25\nCFG：7\n尺寸：832 × 1216', recommendPrompt: 'score_9, score_8_up, score_7_up, source_anime, 1girl, solo', url: 'https://civitai.com/models/257749' },
+  { id: 'm4', name: 'ae.safetensors', type: 'vae', baseModel: 'Flux', triggerWords: '', filePath: 'F:\\ComfyUI\\models\\vae\\ae.safetensors', sizeText: '335MB', tags: ['Flux'], favorite: false, note: 'Flux 配套 VAE', image: '', recommendParams: '作为 VAE 节点直接接到 Flux 工作流的 VAE Decode', recommendPrompt: '', url: 'https://huggingface.co/black-forest-labs/FLUX.1-dev' },
+  { id: 'm5', name: 'control_v11p_sd15_lineart', type: 'controlnet', baseModel: 'SD 1.5', triggerWords: '', filePath: 'F:\\ComfyUI\\models\\controlnet\\control_v11p_sd15_lineart.pth', sizeText: '1.4GB', tags: ['线稿', '姿态'], favorite: false, note: '线稿只参考姿态时用', image: '', recommendParams: 'ControlNet 权重：0.7\n引导起止：0.0 - 0.9\n预处理器：lineart_standard', recommendPrompt: '', url: 'https://huggingface.co/lllyasviel/ControlNet-v1-1' },
+  { id: 'm6', name: '4x-UltraSharp', type: 'upscaler', baseModel: '其他', triggerWords: '', filePath: 'F:\\ComfyUI\\models\\upscale_models\\4x-UltraSharp.pth', sizeText: '67MB', tags: ['放大'], favorite: false, note: '二采后补细节', image: '', recommendParams: '放大倍数：2x / 4x\n重绘幅度：0.35 - 0.45\n采样器：DPM++ 2M Karras', recommendPrompt: '', url: 'https://openmodeldb.info/models/4x-UltraSharp' }
+]

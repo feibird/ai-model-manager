@@ -1,0 +1,14 @@
+# 依赖和打包产物不进仓库
+node_modules/
+dist/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+
+# 系统 / 本地临时文件
+.DS_Store
+Thumbs.db
+*.log
+*.local
